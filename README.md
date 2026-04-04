@@ -34,7 +34,7 @@ npm run lint
 
 - `src/components/Contador.jsx`: componente funcional com `useState` e evento `onClick`.
 
-✒️ Autor
+Autor
 Jardheson Oliveira Software Engineer
 
 "Código é poesia escrita para máquinas, mas lida por humanos."
